@@ -1,0 +1,11 @@
+{
+  "name": "pc-flipping-guide",
+  "version": "1.0.0",
+  "description": "A practical guide to flipping and building PCs, plus small tools: purchase-slip generator, PSU tier check and budget-split check.",
+  "type": "module",
+  "bin": { "flip": "bin/flip.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "author": "Raafae Saeed-Jaan",
+  "license": "MIT"
+}

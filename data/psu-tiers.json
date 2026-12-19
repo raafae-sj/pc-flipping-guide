@@ -1,0 +1,23 @@
+{
+  "source": "Cultists Network PSU Tier List, rev. 17.0g (2023-04-11), https://cultists.network/140/psu-tier-list/",
+  "licence": "CC BY-NC-SA 4.0 (see data/LICENSE-psu-data.md). Small hand-picked subset only.",
+  "entries": [
+    { "brand": "EVGA", "keys": ["b"], "maxWatts": 600, "tier": "E", "note": "EVGA B series up to 600W" },
+    { "brand": "EVGA", "keys": ["b"], "minWatts": 601, "maxWatts": 700, "tier": "C", "note": "EVGA B 700W" },
+    { "brand": "EVGA", "keys": ["bt"], "tier": "D", "note": "Only for builds with integrated graphics (low priority subtier)" },
+    { "brand": "EVGA", "keys": ["bq"], "tier": "C", "note": "" },
+    { "brand": "EVGA", "keys": ["n1", "n2", "w1"], "tier": "F", "note": "Replace immediately" },
+    { "brand": "EVGA", "keys": ["g3", "g6", "p2"], "tier": "A", "note": "SuperNOVA G3 / G6 / P2" },
+    { "brand": "Corsair", "keys": ["rmx", "rm"], "tier": "A", "note": "2018/2019 and newer revisions; check the model year" },
+    { "brand": "Corsair", "keys": ["cxm"], "tier": "C", "note": "CX-M 2021" },
+    { "brand": "Corsair", "keys": ["cv"], "minWatts": 650, "tier": "C", "note": "CV 650/750W" },
+    { "brand": "Corsair", "keys": ["cv"], "maxWatts": 550, "tier": "D", "note": "Only for builds with integrated graphics" },
+    { "brand": "Cooler Master", "keys": ["vgoldv2"], "tier": "A", "note": "V Gold V2" },
+    { "brand": "Cooler Master", "keys": ["mwegoldv2"], "tier": "B", "note": "MWE Gold V2" },
+    { "brand": "Cooler Master", "keys": ["elite", "elitev2", "elitev3", "elitev4"], "tier": "E", "note": "Avoid" },
+    { "brand": "Seasonic", "keys": ["focusgx"], "tier": "A", "note": "Focus GX" },
+    { "brand": "be quiet!", "keys": ["purepower11fm"], "maxWatts": 750, "tier": "B", "note": "Pure Power 11 FM up to 750W" },
+    { "brand": "Gigabyte", "keys": ["pgm"], "maxWatts": 850, "tier": "F", "note": "Very high DOA rate; early P-GM units had QC issues" },
+    { "brand": "Gigabyte", "keys": ["pgm"], "minWatts": 1000, "tier": "C", "note": "1000W assumed fixed but unconfirmed" }
+  ]
+}

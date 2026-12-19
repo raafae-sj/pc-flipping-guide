@@ -1,0 +1,13 @@
+{
+  "gpuBrand": "amd",
+  "specs": {
+    "cpu": "Intel i5-4690K",
+    "motherboard": "MSI Z97-G55 SLI",
+    "ram": "2x8GB DDR3",
+    "gpu": "AMD Radeon HD 7870",
+    "psu": "EVGA 600B",
+    "case": "NZXT H500"
+  },
+  "psuDetail": { "brand": "EVGA", "model": "600B", "watts": 600 },
+  "seller": { "contact": "Facebook Messenger", "supportDays": 14 }
+}

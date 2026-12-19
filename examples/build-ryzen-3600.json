@@ -1,0 +1,13 @@
+{
+  "gpuBrand": "nvidia",
+  "specs": {
+    "cpu": "AMD Ryzen 5 3600",
+    "motherboard": "Asus A320M-K",
+    "ram": "2x8GB DDR4",
+    "gpu": "Nvidia GTX 1050",
+    "psu": "EVGA 450W",
+    "case": "Cooler Master Q300L"
+  },
+  "psuDetail": { "brand": "EVGA", "model": "450W", "watts": 450 },
+  "seller": { "contact": "Facebook Messenger", "supportDays": 14 }
+}
