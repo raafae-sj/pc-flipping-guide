@@ -26,7 +26,7 @@
 
 Give every buyer a slip with the full specs and setup steps, so they can set the PC up and so they have a record of what they bought.
 
-Generate it from a build file so you never retype specs:
+Generate it from a build in your [ledger](07-ledger.md) with `flip build slip <id>`, or from a standalone build file so you never retype specs:
 
 ```
 node bin/flip.js slip examples/build-ryzen-3600.json

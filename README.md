@@ -4,13 +4,16 @@
 
 A practical guide to **buying parts, building, testing and selling PCs**, written from my own experience flipping PCs. It also works as a guide for building your very first PC for yourself.
 
-It comes with three small command-line tools (plain Node.js, no dependencies) that automate the boring and risky parts:
+It comes with a command-line toolkit, `flip` (plain Node.js, no dependencies), that automates the boring and risky parts:
 
 | Tool | What it does |
 |------|--------------|
-| `flip slip` | Generates the purchase slip from a build file, so you never retype specs |
-| `flip psu` | Checks a power supply against a PSU tier list before you sell it |
-| `flip budget` | Checks your GPU and CPU/board/RAM/cooler spend against the guide's budget splits |
+| **Ledger** (`part`, `build`, `sell`, `overhead`, `stock`, `report`) | Tracks parts, builds, costs, sales, fees and overheads, and shows profit, margin and days to sell |
+| `flip slip` / `flip build slip` | Generates the purchase slip from a build, so you never retype specs |
+| `flip psu` | Checks a power supply against a PSU tier list before you sell it. A Tier F PSU can't be listed |
+| `flip budget` / `flip build budget` | Checks your GPU and CPU/board/RAM/cooler spend against the guide's splits. Works for your own first build |
+| `flip profit` | Estimates profit, ROI, margin and the break-even sale price before you buy |
+| `flip compare` | Buy vs outsource vs build it yourself, with your own time priced in |
 
 ## The guide
 
@@ -20,6 +23,8 @@ It comes with three small command-line tools (plain Node.js, no dependencies) th
 4. [What to look for in each part](docs/04-parts.md)
 5. [Testing](docs/05-testing.md)
 6. [Listing and selling](docs/06-listing-and-selling.md)
+7. [Tracking stock, cost and profit with `flip`](docs/07-ledger.md)
+8. [Estimating profit before you buy: `flip profit`](docs/08-profit-calculator.md)
 
 ## Try the tools
 
@@ -40,6 +45,8 @@ node bin/flip.js budget 900 300 270
 
 npm test
 ```
+
+The full ledger walkthrough is in [docs/07-ledger.md](docs/07-ledger.md). Your ledger is stored in `data/ledger.json`, which git ignores, so your costs stay private.
 
 A build file looks like [this](examples/build-i5-4690k.json): specs for the slip, optional PSU details for the check, and your support line.
 

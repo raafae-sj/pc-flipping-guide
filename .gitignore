@@ -1,3 +1,5 @@
 node_modules/
 .env
 *.local.json
+data/ledger.json
+data/ledger.json.tmp
