@@ -20,6 +20,11 @@ Prices are in pounds. Dates are `YYYY-MM-DD` and default to today.
 ```bash
 # 1. Record parts as you buy them
 node bin/flip.js part add --type cpu --brand Intel --model i5-4690K --price 40 --source Marketplace --seller Sam --condition used
+node bin/flip.js part add --type gpu --brand MSI --model "RTX 3060" --price 150 --source eBay
+node bin/flip.js part add --type motherboard --brand MSI --model "B660M" --price 60 --source eBay
+node bin/flip.js part add --type ram --brand Corsair --model "Vengeance 16GB" --price 30 --source eBay
+node bin/flip.js part add --type cooler --brand "Cooler Master" --model "212" --price 15 --source eBay
+node bin/flip.js part add --type case --brand Fractal --model "Pop Air" --price 40 --source eBay
 node bin/flip.js part add --type psu --brand Corsair --model "RMx 750" --watts 750 --price 60 --source eBay
 
 # 2. Group parts into a build (the PSU is checked against the tier list automatically)
